@@ -138,6 +138,9 @@ This repository tracks the leading **commercial SaaS platforms** and vetted **op
 - **[Restaurant POS & KDS (React + SurrealDB)](https://github.com/ahmedali5530/restaurant-pos)** [![GitHub_Stars](https://img.shields.io/github/stars/ahmedali5530/restaurant-pos?style=social&color=white)](https://github.com/ahmedali5530/restaurant-pos/stargazers)  
   Unified real-time restaurant POS built with React and SurrealDB for cafes, food trucks, and chains, integrating ordering, kitchen display, delivery, and inventory.
 
+- **[Openfront Restaurant](https://github.com/openshiporg/openfront-restaurant)** [![GitHub_Stars](https://img.shields.io/github/stars/openshiporg/openfront-restaurant?style=social&color=white)](https://github.com/openshiporg/openfront-restaurant/stargazers) - Restaurant ordering, POS, kitchen display, and table management built on Next.js, KeystoneJS, and PostgreSQL (MIT).
+
+
 ---
 
 ### 🛠️ Architectural Guidance for Custom Stacks
